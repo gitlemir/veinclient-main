@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.krisstal.crybaby.Mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "azensreload.general.mixin-refmap.json",
+  "minVersion": "0.8"
+}
